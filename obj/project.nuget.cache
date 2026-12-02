@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "oM+hIUOF/hI=",
+  "dgSpecHash": "cn0xp85tXIo=",
   "success": true,
   "projectFilePath": "C:\\Users\\macku\\labs\\Documents\\warp-lab09-rogue-screen\\warp-lab09-rogue-screen.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\macku\\.nuget\\packages\\csvhelper\\33.0.1\\csvhelper.33.0.1.nupkg.sha512",
     "C:\\Users\\macku\\.nuget\\packages\\spectre.console\\0.49.1\\spectre.console.0.49.1.nupkg.sha512"
   ],
   "logs": []

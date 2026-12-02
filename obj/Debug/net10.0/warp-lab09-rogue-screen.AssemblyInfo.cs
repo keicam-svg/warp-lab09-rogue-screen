@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("warp-lab09-rogue-screen")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2335f615a1c36301370e1e15b0c09c214a5f1959")]
 [assembly: System.Reflection.AssemblyProductAttribute("warp-lab09-rogue-screen")]
 [assembly: System.Reflection.AssemblyTitleAttribute("warp-lab09-rogue-screen")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

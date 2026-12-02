@@ -15,3 +15,6 @@ C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\refint\w
 C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\warp-lab09-rogue-screen.pdb
 C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\warp-lab09-rogue-screen.genruntimeconfig.cache
 C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\ref\warp-lab09-rogue-screen.dll
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\warp-lab09-rogue-screen.sourcelink.json
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\bin\Debug\net10.0\Data\monsters.csv
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\bin\Debug\net10.0\CsvHelper.dll
