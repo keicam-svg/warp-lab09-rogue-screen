@@ -1,0 +1,17 @@
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\bin\Debug\net10.0\warp-lab09-rogue-screen.exe
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\bin\Debug\net10.0\warp-lab09-rogue-screen.deps.json
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\bin\Debug\net10.0\warp-lab09-rogue-screen.runtimeconfig.json
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\bin\Debug\net10.0\warp-lab09-rogue-screen.dll
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\bin\Debug\net10.0\warp-lab09-rogue-screen.pdb
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\bin\Debug\net10.0\Spectre.Console.dll
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\warp-lab09-rogue-screen.csproj.AssemblyReference.cache
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\warp-lab09-rogue-screen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\warp-lab09-rogue-screen.AssemblyInfoInputs.cache
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\warp-lab09-rogue-screen.AssemblyInfo.cs
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\warp-lab09-rogue-screen.csproj.CoreCompileInputs.cache
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\warp-lab.F0DEE277.Up2Date
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\warp-lab09-rogue-screen.dll
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\refint\warp-lab09-rogue-screen.dll
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\warp-lab09-rogue-screen.pdb
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\warp-lab09-rogue-screen.genruntimeconfig.cache
+C:\Users\macku\labs\Documents\warp-lab09-rogue-screen\obj\Debug\net10.0\ref\warp-lab09-rogue-screen.dll
