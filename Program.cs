@@ -8,12 +8,12 @@ AnsiConsole.MarkupLine("[grey]Kreator bohatera RPG[/]");
 AnsiConsole.WriteLine();
 
 // Pytania o bohatera
-var name = AnsiConsole.Ask<string>("Podaj imię bohatera:");
+var name = AnsiConsole.Ask<string>("Podaj imię Bohatera:");
 
 var heroClass = AnsiConsole.Prompt(
     new SelectionPrompt<string>()
         .Title("Wybierz [green]klasę[/] bohatera")
-        .AddChoices("Wojownik", "Mag", "Łotrzyk"));
+        .AddChoices("Wojownik", "Mag", "Kusznik"));
 
 var race = AnsiConsole.Prompt(
     new SelectionPrompt<string>()
